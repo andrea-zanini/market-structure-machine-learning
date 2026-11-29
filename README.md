@@ -59,8 +59,6 @@ State statistics are computed on the S&P 500 log returns of the days assigned to
 | Train | Bear | -36.0% | 31.0% | 0.965 | 34.2% |
 | Validation | Bull | +34.8% | 11.3% | 0.987 | 79.5% |
 | Validation | Bear | -33.8% | 16.5% | 0.949 | 20.5% |
-| Test | Bull | +26.2% | 11.9% | | 70.7% |
-| Test | Bear | -39.0% | 25.0% | | 29.3% |
 
 Persistence is the probability of staying in the same state from one day to the next. The expected duration is $1/(1 - p)$, about 54 days for Bull and 29 days for Bear.
 
@@ -116,7 +114,7 @@ Persistence is the probability of staying in the same state from one day to the 
 - `data/feature` → train, validation and test principal components built from the snapshot
 - `data/plot` → regime chart
 - `main.py` → state selection, state profiles and regime chart
-- `docs/technical_report.pdf` → detailed methodology
+- `documents/technical_report.pdf` → detailed methodology
 
 To reproduce the published numbers run `python main.py`: it uses the saved snapshot in `data/`. `src/clean_data.py` downloads fresh data from yfinance and overwrites the snapshot, so the sample and the results change with the download date.
 

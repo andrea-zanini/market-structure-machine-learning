@@ -125,8 +125,6 @@ Information criteria improve monotonically on the train set and the validation l
 | Train | Bear | -36.0% | 31.0% | -1.31 | 0.965 | 34.2% |
 | Validation | Bull | +34.8% | 11.3% | 2.67 | 0.987 | 79.5% |
 | Validation | Bear | -33.8% | 16.5% | -2.33 | 0.949 | 20.5% |
-| Test | Bull | +26.2% | 11.9% | | | 70.7% |
-| Test | Bear | -39.0% | 25.0% | | | 29.3% |
 
 The Sharpe ratio uses a risk-free rate of 4.65%. Mean is the average daily log return times 252, volatility the daily standard deviation times $\sqrt{252}$. On the train and validation sets persistence is the staying probability of the transition matrix and its empirical counterpart respectively.
 
