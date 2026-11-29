@@ -62,8 +62,8 @@ def state_selection(train: pd.DataFrame):
                                        "Volatilità": round(volatilità, 4) * 100,
                                        "Sharpe Ratio": round(sharpe_ratio, 4),
                                        "Persistenza": round(persistenza[s], 4),
-                                       "Osservazioni %": round(conteggio * 100, 2)
-                                       })         
+                                       "Osservazioni %": round(conteggio * 100, 2)})   
+                  
         state_profile[n] = pd.DataFrame(metriche_per_stato).set_index("Stato")
            
     metriche = pd.DataFrame({"Log-Likelihood": probabilità,
@@ -117,8 +117,8 @@ def validation_states(model: dict, validation: pd.DataFrame):
                                        "Volatilità": round(volatilità, 4) * 100,
                                        "Sharpe Ratio": round(sharpe_ratio, 4),
                                        "Persistenza": round(persistenza[s], 4),
-                                       "Osservazioni %": round(conteggio * 100, 2)
-                                       })         
+                                       "Osservazioni %": round(conteggio * 100, 2)})
+                     
         state_profile[n] = pd.DataFrame(metriche_per_stato).set_index("Stato")
             
     metriche = pd.DataFrame({"Log-Likelihood": probabilità,

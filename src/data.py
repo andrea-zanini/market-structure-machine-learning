@@ -24,9 +24,9 @@ def get_data():
     if prices.isna().sum().sum() > 0:
         
         mask = prices.isna().mean(axis = 0) <= (1 - thresold_data)
-        group = prices.loc[:, mask]
-        group.ffill(inplace = True)
-        group.bfill(inplace = True)
+        prices = prices.loc[:, mask]
+        prices.ffill(inplace = True)
+        prices.bfill(inplace = True)
 
     if method == "log":
         
